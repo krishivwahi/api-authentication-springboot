@@ -4,11 +4,12 @@ set -e
 # 1. Run the actual changeset versioning
 pnpm changeset version
 
-# 2. Sync to props file
+# 2. Sync to pom.xml files
 PACKAGE_VERSION=$(jq -r '.version' package.json)
-echo "Syncing Directory.Packages.props to $PACKAGE_VERSION"
+echo "Syncing pom.xml versions to $PACKAGE_VERSION"
 
-sed -i "s|<Version>.*</Version>|<Version>$PACKAGE_VERSION</Version>|g" Directory.Packages.props
+# Update root pom.xml and submodules
+mvn versions:set -DnewVersion="$PACKAGE_VERSION" -DgenerateBackupPoms=false || true
 
-# 3. Explicitly stage the file so the Action commits it
-git add Directory.Packages.props
+# 3. Explicitly stage pom.xml files
+git add pom.xml monocloud-spring-boot-starter/pom.xml samples/spring-boot-sample/pom.xml
