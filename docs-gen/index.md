@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://www.monocloud.com?utm_source=github&utm_medium=backend_java" target="_blank" rel="noopener noreferrer">
     <picture>
-      <img src="banner.svg" alt="MonoCloud Banner">
+      <img src="MonoCloud.png" alt="MonoCloud Banner" width="400">
     </picture>
   </a>
 </div>

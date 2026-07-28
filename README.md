@@ -1,18 +1,18 @@
 <div align="center">
   <a href="https://www.monocloud.com?utm_source=github&utm_medium=backend_java" target="_blank" rel="noopener noreferrer">
     <picture>
-      <img src="banner.svg" alt="MonoCloud Banner">
+      <img src="MonoCloud.png" alt="MonoCloud Banner" width="400">
     </picture>
   </a>
   <div align="right">
-    <a href="https://central.sonatype.com/artifact/com.monocloud/monocloud-spring-boot-starter" target="_blank">
-      <img src="https://img.shields.io/maven-central/v/com.monocloud/monocloud-spring-boot-starter" alt="Maven Central" />
+    <a href="https://github.com/krishivwahi/api-authentication-springboot" target="_blank">
+      <img src="https://img.shields.io/badge/version-1.0.0--SNAPSHOT-blue.svg" alt="Version" />
     </a>
     <a href="https://opensource.org/licenses/MIT">
       <img src="https://img.shields.io/:license-MIT-blue.svg?style=flat" alt="License: MIT" />
     </a>
-    <a href="https://github.com/monocloud/spring-boot-starter/actions/workflows/build.yaml">
-      <img src="https://github.com/monocloud/spring-boot-starter/actions/workflows/build.yaml/badge.svg" alt="Build Status" />
+    <a href="https://github.com/krishivwahi/api-authentication-springboot/actions/workflows/build.yaml">
+      <img src="https://github.com/krishivwahi/api-authentication-springboot/actions/workflows/build.yaml/badge.svg" alt="Build Status" />
     </a>
   </div>
 </div>
@@ -38,8 +38,9 @@ The SDK handles:
 
 ## 📘 Documentation
 
-- **Documentation:** [https://www.monocloud.com/docs](https://www.monocloud.com/docs?utm_source=github&utm_medium=backend_java)
-- **API Reference:** [https://monocloud.github.io/spring-boot-starter](https://monocloud.github.io/spring-boot-starter)
+- **Quickstart Guide:** [`QUICKSTART.md`](QUICKSTART.md)
+- **SDK Technical Reference:** [`docs/reference.md`](docs/reference.md)
+- **Official Documentation:** [https://www.monocloud.com/docs](https://www.monocloud.com/docs?utm_source=github&utm_medium=backend_java)
 
 ## Supported Platforms
 
