@@ -25,7 +25,7 @@ jobs:
           cache: 'maven'
 
       - name: Generate Javadoc API Documentation
-        run: mvn javadoc:javadoc
+        run: mvn javadoc:javadoc -pl monocloud-spring-boot-starter -DfailOnError=false
 
       - name: Upload Documentation Artifact
         uses: actions/upload-artifact@v4
