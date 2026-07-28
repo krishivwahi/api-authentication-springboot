@@ -1,0 +1,13 @@
+{
+  "name": "@monocloud/spring-boot-starter",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "gen:docs": "mvn javadoc:javadoc",
+    "changeset": "changeset"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.1"
+  },
+  "packageManager": "pnpm@10.24.0"
+}

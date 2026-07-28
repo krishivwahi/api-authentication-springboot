@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+monocloud:
+  auth:
+    tenant-domain: https://aaaa.in.monocloud.dev
+    audience: https://mycoolapi.com
+    client-id: mhcOp84FvJTZv5pgrxjRs
+    client-authentication-method: post
+    introspect-jwt-tokens: false
+    clock-skew: 5m
+    role-claim-type: groups
+    groups-authority-prefix: "GROUP_"
+    enable-caching: true
+    cache-duration: 5m
+
