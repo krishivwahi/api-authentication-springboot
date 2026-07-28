@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "gen:docs": "mvn javadoc:javadoc",
+    "gen:docs": "node scripts/gen-docs.js",
     "changeset": "changeset"
   },
   "devDependencies": {
