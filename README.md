@@ -187,6 +187,19 @@ monocloud:
 
 The SDK **detects the token format automatically** — JWTs are validated locally against tenant public keys (JWKS), and opaque tokens are introspected. To force introspection even for JWTs, set `monocloud.auth.introspect-jwt-tokens: true`.
 
+#### Target Custom Trust Stores
+
+If your tenant uses custom mTLS Trust Stores, append the trust store path to your `tenant-domain`:
+
+```yaml
+monocloud:
+  auth:
+    tenant-domain: https://<your-tenant-domain>.monocloud.com/truststores/<trust-store-id>
+    validate-certificate-binding: true
+```
+
+The SDK automatically resolves discovery metadata, `mtls_endpoint_aliases`, and signing keys for the targeted trust store.
+
 ---
 
 ## Configuration Properties Reference
